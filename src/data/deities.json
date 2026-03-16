@@ -1,0 +1,802 @@
+[
+  {
+    "id": "isis",
+    "name": "Isis",
+    "gender": "goddess",
+    "title": "Goddess of Magic & Rebirth",
+    "glyph": "𓋹",
+    "traits": ["master of magic", "fierce protector", "devoted mother", "healer of wounds", "weaver of fate"]
+  },
+  {
+    "id": "hathor",
+    "name": "Hathor",
+    "gender": "goddess",
+    "title": "Goddess of Love, Joy & Music",
+    "glyph": "𓌀",
+    "traits": ["bringer of joy", "lover of music", "mirror of beauty", "cosmic dancer", "nurturing heart"]
+  },
+  {
+    "id": "sekhmet",
+    "name": "Sekhmet",
+    "gender": "goddess",
+    "title": "Goddess of Fire & Healing",
+    "glyph": "🔥",
+    "traits": ["consuming fire", "divine healer", "warrior spirit", "fierce protector", "solar power"]
+  },
+  {
+    "id": "nephthys",
+    "name": "Nephthys",
+    "gender": "goddess",
+    "title": "Goddess of Darkness & Lamentation",
+    "glyph": "𓇋",
+    "traits": ["guardian of the dead", "dark comforter", "secret keeper", "twilight dweller", "faithful mourner"]
+  },
+  {
+    "id": "bastet",
+    "name": "Bastet",
+    "gender": "goddess",
+    "title": "Goddess of Home, Cats & Pleasure",
+    "glyph": "𓃠",
+    "traits": ["gentle protector", "cat-like grace", "home guardian", "pleasure seeker", "sensual dancer"]
+  },
+  {
+    "id": "nut",
+    "name": "Nut",
+    "gender": "goddess",
+    "title": "Goddess of the Sky & Stars",
+    "glyph": "✨",
+    "traits": ["starry canopy", "mother of gods", "infinite embrace", "night guardian", "cosmic womb"]
+  },
+  {
+    "id": "maat",
+    "name": "Ma'at",
+    "gender": "goddess",
+    "title": "Goddess of Truth, Justice & Balance",
+    "glyph": "𓆄",
+    "traits": ["keeper of truth", "divine balance", "cosmic order", "righteous judge", "feather of justice"]
+  },
+  {
+    "id": "wadjet",
+    "name": "Wadjet",
+    "gender": "goddess",
+    "title": "Cobra Goddess of Protection",
+    "glyph": "𓆙",
+    "traits": ["protector of pharaohs", "venomous guardian", "royal cobra", "swift striker", "northern watcher"]
+  },
+  {
+    "id": "selket",
+    "name": "Selket",
+    "gender": "goddess",
+    "title": "Goddess of Scorpions & Healing",
+    "glyph": "𓆑",
+    "traits": ["healer of stings", "scorpion mistress", "breath of life", "protective venom", "desert survivor"]
+  },
+  {
+    "id": "neith",
+    "name": "Neith",
+    "gender": "goddess",
+    "title": "Goddess of War, Weaving & Wisdom",
+    "glyph": "🏹",
+    "traits": ["first weaver", "warrior wisdom", "hunter's aim", "primordial mother", "loom of creation"]
+  },
+  {
+    "id": "mut",
+    "name": "Mut",
+    "gender": "goddess",
+    "title": "Mother Goddess of All Creation",
+    "glyph": "𓄿",
+    "traits": ["mother of all", "vulture wings", "all-encompassing love", "divine queen", "creator's vessel"]
+  },
+  {
+    "id": "nekhbet",
+    "name": "Nekhbet",
+    "gender": "goddess",
+    "title": "Vulture Goddess of Upper Egypt",
+    "glyph": "𓅐",
+    "traits": ["white vulture", "protector of kings", "upper Egypt's crown", "ancient watcher", "death's nurse"]
+  },
+  {
+    "id": "taweret",
+    "name": "Taweret",
+    "gender": "goddess",
+    "title": "Goddess of Childbirth & Fertility",
+    "glyph": "𓂧",
+    "traits": ["pregnant power", "protector of birth", "fierce mother", "hippo grace", "life giver"]
+  },
+  {
+    "id": "renenutet",
+    "name": "Renenutet",
+    "gender": "goddess",
+    "title": "Goddess of Harvest & Fate",
+    "glyph": "𓆍",
+    "traits": ["harvest blessing", "fate weaver", "cobra nurse", "grain protector", "destiny shaper"]
+  },
+  {
+    "id": "tefnut",
+    "name": "Tefnut",
+    "gender": "goddess",
+    "title": "Goddess of Moisture & Rain",
+    "glyph": "🌧️",
+    "traits": ["moisture bringer", "tear of Ra", "lion's rain", "desert's opposite", "twin of Shu"]
+  },
+  {
+    "id": "serqet",
+    "name": "Serqet",
+    "gender": "goddess",
+    "title": "Goddess of Venom & Medicine",
+    "glyph": "𓆒",
+    "traits": ["venom master", "breath controller", "medical magic", "scorpion companion", "antidote provider"]
+  },
+  {
+    "id": "meskhenet",
+    "name": "Meskhenet",
+    "gender": "goddess",
+    "title": "Goddess of Destiny & Childbirth",
+    "glyph": "𓁐",
+    "traits": ["birth brick", "destiny writer", "ka former", "childhood guardian", "fate inscriber"]
+  },
+  {
+    "id": "qadesh",
+    "name": "Qadesh",
+    "gender": "goddess",
+    "title": "Goddess of Sacred Ecstasy",
+    "glyph": "🌹",
+    "traits": ["sacred ecstasy", "pleasure divine", "foreign beauty", "lily holder", "serpent dancer"]
+  },
+  {
+    "id": "heqet",
+    "name": "Heqet",
+    "gender": "goddess",
+    "title": "Frog Goddess of Fertility & Magic",
+    "glyph": "🐸",
+    "traits": ["frog magic", "birth guardian", "life accelerator", "resurrection helper", "fertility magic"]
+  },
+  {
+    "id": "anuket",
+    "name": "Anuket",
+    "gender": "goddess",
+    "title": "Goddess of the Nile's Waters",
+    "glyph": "💧",
+    "traits": ["Nile embracer", "swift arrow", "gazelle grace", "water guardian", "southern princess"]
+  },
+  {
+    "id": "pakhet",
+    "name": "Pakhet",
+    "gender": "goddess",
+    "title": "Goddess of the Hunt & Night",
+    "glyph": "🐆",
+    "traits": ["night hunter", "lone stalker", "desert cat", "moonlit predator", "fierce claws"]
+  },
+  {
+    "id": "satet",
+    "name": "Satet",
+    "gender": "goddess",
+    "title": "Goddess of the Nile Flood",
+    "glyph": "⛲",
+    "traits": ["first Nile flood", "arrow bearer", "border guardian", "southern waters", "abundance shower"]
+  },
+  {
+    "id": "merit",
+    "name": "Merit",
+    "gender": "goddess",
+    "title": "Goddess of Music & Song",
+    "glyph": "🎵",
+    "traits": ["voice of harmony", "musical soul", "song weaver", "joyful spirit", "celestial choir"]
+  },
+  {
+    "id": "menhit",
+    "name": "Menhit",
+    "gender": "goddess",
+    "title": "War Goddess, She Who Massacres",
+    "glyph": "⚔️",
+    "traits": ["battle fury", "lion warrior", "slaughter bringer", "fierce combatant", "war dancer"]
+  },
+  {
+    "id": "seshat",
+    "name": "Seshat",
+    "gender": "goddess",
+    "title": "Goddess of Writing & Measurement",
+    "glyph": "⭐",
+    "traits": ["star measurer", "temple builder", "record keeper", "palm rib counter", "truth scribe"]
+  },
+  {
+    "id": "unut",
+    "name": "Unut",
+    "gender": "goddess",
+    "title": "Hare Goddess of the Swift Hour",
+    "glyph": "🐇",
+    "traits": ["swift runner", "hare goddess", "quick thinker", "dawn racer", "nimble spirit"]
+  },
+  {
+    "id": "nebhut",
+    "name": "Neb-hut",
+    "gender": "goddess",
+    "title": "Lady of the House of the Dead",
+    "glyph": "𓉐",
+    "traits": ["house mistress", "death companion", "hidden protector", "underworld guide", "secret keeper"]
+  },
+  {
+    "id": "kebechet",
+    "name": "Kebechet",
+    "gender": "goddess",
+    "title": "Goddess of Purification",
+    "glyph": "💫",
+    "traits": ["cooling waters", "purifying snake", "star daughter", "embalmer's helper", "refreshing spirit"]
+  },
+  {
+    "id": "imentet",
+    "name": "Imentet",
+    "gender": "goddess",
+    "title": "Goddess of the West & the Dead",
+    "glyph": "🌅",
+    "traits": ["western welcome", "sunset goddess", "dead's embrace", "horizon keeper", "afterlife guide"]
+  },
+  {
+    "id": "iusaaset",
+    "name": "Iusaaset",
+    "gender": "goddess",
+    "title": "Grandmother of the Gods",
+    "glyph": "🌳",
+    "traits": ["grandmother wisdom", "original shadow", "first growth", "acacia tree", "genesis spirit"]
+  },
+  {
+    "id": "sopdet",
+    "name": "Sopdet",
+    "gender": "goddess",
+    "title": "Goddess of Sirius & the Flood",
+    "glyph": "🌟",
+    "traits": ["Sirius star", "flood herald", "new year goddess", "teardrop of Isis", "cosmic clock"]
+  },
+  {
+    "id": "nehmetawy",
+    "name": "Nehmetawy",
+    "gender": "goddess",
+    "title": "Goddess Who Embraces Those in Need",
+    "glyph": "🫂",
+    "traits": ["embracing heart", "gentle comforter", "sistrum player", "monkey companion", "divine consoler"]
+  },
+  {
+    "id": "raet-tawy",
+    "name": "Raet-Tawy",
+    "gender": "goddess",
+    "title": "Female Counterpart of Ra",
+    "glyph": "☀️",
+    "traits": ["solar feminine", "Ra's reflection", "southern sun", "golden radiance", "cosmic mirror"]
+  },
+  {
+    "id": "weret-hekau",
+    "name": "Weret-Hekau",
+    "gender": "goddess",
+    "title": "Great of Magic",
+    "glyph": "🐍",
+    "traits": ["great enchantress", "magic personified", "uraeus power", "royal protector", "spell weaver"]
+  },
+  {
+    "id": "naunet",
+    "name": "Naunet",
+    "gender": "goddess",
+    "title": "Goddess of the Primordial Waters",
+    "glyph": "〰️",
+    "traits": ["primordial deep", "cosmic ocean", "first waters", "ancient darkness", "Ogdoad member"]
+  },
+  {
+    "id": "hauhet",
+    "name": "Hauhet",
+    "gender": "goddess",
+    "title": "Goddess of Infinite Space",
+    "glyph": "♾️",
+    "traits": ["boundless space", "infinite goddess", "endless horizon", "cosmic expanse", "limitless being"]
+  },
+  {
+    "id": "kauket",
+    "name": "Kauket",
+    "gender": "goddess",
+    "title": "Goddess of Darkness & Night",
+    "glyph": "🌑",
+    "traits": ["primordial night", "darkness goddess", "Ogdoad member", "pre-dawn void", "night eternal"]
+  },
+  {
+    "id": "amunet",
+    "name": "Amunet",
+    "gender": "goddess",
+    "title": "Goddess of the Hidden & Mystery",
+    "glyph": "🌫️",
+    "traits": ["hidden one", "veiled mystery", "invisible force", "primordial wind", "Ogdoad member"]
+  },
+  {
+    "id": "tasenetnofret",
+    "name": "Tasenetnofret",
+    "gender": "goddess",
+    "title": "The Good Sister of Kom Ombo",
+    "glyph": "💛",
+    "traits": ["beautiful sister", "Kom Ombo grace", "healing power", "temple beauty", "Sobek's consort"]
+  },
+  {
+    "id": "repyt",
+    "name": "Repyt",
+    "gender": "goddess",
+    "title": "Lioness Goddess of Athribis",
+    "glyph": "🦁",
+    "traits": ["Athribis lioness", "warrior grace", "solar power", "fierce protector", "lion queen"]
+  },
+  {
+    "id": "ammit",
+    "name": "Ammit",
+    "gender": "goddess",
+    "title": "Devourer of the Unworthy Heart",
+    "glyph": "⚖️",
+    "traits": ["heart devourer", "unworthy's end", "balance enforcer", "scales watcher", "final judgment"]
+  },
+  {
+    "id": "mafdet",
+    "name": "Mafdet",
+    "gender": "goddess",
+    "title": "Goddess of Justice & Execution",
+    "glyph": "🐈",
+    "traits": ["swift justice", "cheetah speed", "execution's grace", "snake killer", "pharaoh's protector"]
+  },
+  {
+    "id": "hatmehit",
+    "name": "Hatmehit",
+    "gender": "goddess",
+    "title": "Fish Goddess of Life & the Sea",
+    "glyph": "🐟",
+    "traits": ["fish mother", "Nile's life", "sea keeper", "water blessing", "aquatic abundance"]
+  },
+  {
+    "id": "mehet-weret",
+    "name": "Mehet-Weret",
+    "gender": "goddess",
+    "title": "Great Cow of the Celestial Waters",
+    "glyph": "🐄",
+    "traits": ["great flood cow", "celestial waters", "cosmic bovine", "star bearer", "sky ocean"]
+  },
+  {
+    "id": "wosret",
+    "name": "Wosret",
+    "gender": "goddess",
+    "title": "Goddess of Thebes & Power",
+    "glyph": "𓅱",
+    "traits": ["Theban power", "mighty goddess", "strong arm", "city protector", "ancient throne"]
+  },
+  {
+    "id": "shesmetet",
+    "name": "Shesmetet",
+    "gender": "goddess",
+    "title": "Lioness Goddess of Power",
+    "glyph": "🦁",
+    "traits": ["leonine power", "fierce lioness", "solar warrior", "desert heat", "untamed spirit"]
+  },
+  {
+    "id": "nebet-ankh",
+    "name": "Nebet-Ankh",
+    "gender": "goddess",
+    "title": "Mistress of Life",
+    "glyph": "☥",
+    "traits": ["life's mistress", "living blessing", "vital force", "ankh bearer", "existence gift"]
+  },
+  {
+    "id": "horit",
+    "name": "Horit",
+    "gender": "goddess",
+    "title": "Goddess of the Sky's Face",
+    "glyph": "🌤️",
+    "traits": ["sky face", "cloud weaver", "dawn painter", "celestial sight", "horizon gazer"]
+  },
+  {
+    "id": "nebethetepet",
+    "name": "Nebethetepet",
+    "gender": "goddess",
+    "title": "Hand of Atum, Goddess of Offerings",
+    "glyph": "🤲",
+    "traits": ["offering hand", "Atum's hand", "creative act", "divine gesture", "primal touch"]
+  },
+  {
+    "id": "ipet",
+    "name": "Ipet",
+    "gender": "goddess",
+    "title": "Hippo Goddess of Protection & Magic",
+    "glyph": "🦛",
+    "traits": ["hippo magic", "birth protector", "household guardian", "powerful mother", "Theban goddess"]
+  },
+  {
+    "id": "osiris",
+    "name": "Osiris",
+    "gender": "god",
+    "title": "God of the Afterlife & Renewal",
+    "glyph": "𓇳",
+    "traits": ["green resurrection", "grain spirit", "afterlife judge", "eternal renewal", "death's wisdom"]
+  },
+  {
+    "id": "ra",
+    "name": "Ra",
+    "gender": "god",
+    "title": "God of the Sun & Creation",
+    "glyph": "☀️",
+    "traits": ["solar radiance", "creator's will", "daily journey", "cosmic fire", "divine kingship"]
+  },
+  {
+    "id": "horus",
+    "name": "Horus",
+    "gender": "god",
+    "title": "God of the Sky & Protection",
+    "glyph": "𓅃",
+    "traits": ["falcon vision", "sky protector", "rightful heir", "solar eye", "warrior king"]
+  },
+  {
+    "id": "thoth",
+    "name": "Thoth",
+    "gender": "god",
+    "title": "God of Wisdom & Writing",
+    "glyph": "𓅂",
+    "traits": ["lunar wisdom", "cosmic scribe", "truth measurer", "magic master", "divine calculator"]
+  },
+  {
+    "id": "anubis",
+    "name": "Anubis",
+    "gender": "god",
+    "title": "God of the Dead & Transitions",
+    "glyph": "𓃣",
+    "traits": ["death guide", "balance keeper", "embalmer's art", "transition guardian", "black jackal"]
+  },
+  {
+    "id": "set",
+    "name": "Set",
+    "gender": "god",
+    "title": "God of Chaos & the Desert",
+    "glyph": "⚡",
+    "traits": ["chaos bringer", "desert storm", "strength unbound", "foreign power", "thunderous force"]
+  },
+  {
+    "id": "ptah",
+    "name": "Ptah",
+    "gender": "god",
+    "title": "God of Craft & Architects",
+    "glyph": "𓊹",
+    "traits": ["master craftsman", "word of creation", "Memphis patron", "architect divine", "form giver"]
+  },
+  {
+    "id": "sobek",
+    "name": "Sobek",
+    "gender": "god",
+    "title": "God of the Nile & Strength",
+    "glyph": "𓆊",
+    "traits": ["crocodile power", "Nile master", "water strength", "military might", "pharaoh's protector"]
+  },
+  {
+    "id": "khnum",
+    "name": "Khnum",
+    "gender": "god",
+    "title": "God of Creation & the Nile",
+    "glyph": "𓄀",
+    "traits": ["potter's wheel", "ram-headed creator", "body sculptor", "Nile source", "ka former"]
+  },
+  {
+    "id": "geb",
+    "name": "Geb",
+    "gender": "god",
+    "title": "God of the Earth & Plants",
+    "glyph": "🌿",
+    "traits": ["earth laughter", "ground shaker", "plant grower", "goose father", "earth's body"]
+  },
+  {
+    "id": "atum",
+    "name": "Atum",
+    "gender": "god",
+    "title": "God of the Setting Sun & Completion",
+    "glyph": "🌇",
+    "traits": ["complete one", "sunset wisdom", "self-created", "divine completion", "primordial man"]
+  },
+  {
+    "id": "shu",
+    "name": "Shu",
+    "gender": "god",
+    "title": "God of Air & Sunlight",
+    "glyph": "💨",
+    "traits": ["air lifter", "sunlight carrier", "sky supporter", "twin of Tefnut", "breath of life"]
+  },
+  {
+    "id": "khepri",
+    "name": "Khepri",
+    "gender": "god",
+    "title": "God of the Rising Sun & Renewal",
+    "glyph": "🪲",
+    "traits": ["dawn pusher", "renewal spirit", "scarab roller", "morning sun", "rebirth cycle"]
+  },
+  {
+    "id": "amun",
+    "name": "Amun",
+    "gender": "god",
+    "title": "Hidden God, King of the Gods",
+    "glyph": "𓅱",
+    "traits": ["hidden power", "wind invisible", "king of gods", "divine breath", "cosmic mystery"]
+  },
+  {
+    "id": "montu",
+    "name": "Montu",
+    "gender": "god",
+    "title": "God of War & the Scorching Sun",
+    "glyph": "🌞",
+    "traits": ["war heat", "falcon warrior", "solar scorcher", "battle fury", "Theban hawk"]
+  },
+  {
+    "id": "min",
+    "name": "Min",
+    "gender": "god",
+    "title": "God of Fertility & Sexuality",
+    "glyph": "🌾",
+    "traits": ["fertility rite", "desert traveler", "caravan guardian", "sexual power", "harvest blessing"]
+  },
+  {
+    "id": "khonsu",
+    "name": "Khonsu",
+    "gender": "god",
+    "title": "God of the Moon & Time",
+    "glyph": "🌙",
+    "traits": ["moon traveler", "time measurer", "healing touch", "night wanderer", "calendar keeper"]
+  },
+  {
+    "id": "bes",
+    "name": "Bes",
+    "gender": "god",
+    "title": "Dwarf God of Protection & Pleasure",
+    "glyph": "🎭",
+    "traits": ["joy bringer", "childbirth guardian", "music maker", "dwarf protector", "laughter god"]
+  },
+  {
+    "id": "hapi",
+    "name": "Hapi",
+    "gender": "god",
+    "title": "God of the Nile's Flood",
+    "glyph": "🌊",
+    "traits": ["flood bringer", "abundance provider", "Nile father", "green and blue", "dual crown"]
+  },
+  {
+    "id": "reshep",
+    "name": "Reshep",
+    "gender": "god",
+    "title": "God of Lightning & War",
+    "glyph": "⚡",
+    "traits": ["lightning strike", "war fury", "Syrian power", "gazelle hunter", "battle storm"]
+  },
+  {
+    "id": "sokar",
+    "name": "Sokar",
+    "gender": "god",
+    "title": "God of the Necropolis",
+    "glyph": "𓅃",
+    "traits": ["death craftsman", "necropolis lord", "Memphite death", "resurrection artisan", "hawk of the dead"]
+  },
+  {
+    "id": "onuris",
+    "name": "Onuris",
+    "gender": "god",
+    "title": "God of War & the Hunt",
+    "glyph": "🏹",
+    "traits": ["sky carrier", "hunter's spear", "distant retriever", "war leader", "lion slayer"]
+  },
+  {
+    "id": "haroeris",
+    "name": "Haroeris",
+    "gender": "god",
+    "title": "Horus the Elder, God of Light",
+    "glyph": "🌅",
+    "traits": ["elder Horus", "ancient light", "sky elder", "primordial sun", "original hawk"]
+  },
+  {
+    "id": "nemty",
+    "name": "Nemty",
+    "gender": "god",
+    "title": "God of the Eastern Desert & Ferrying",
+    "glyph": "⛵",
+    "traits": ["ferryboat master", "eastern traveler", "desert crosser", "betrayer redeemed", "golden claws"]
+  },
+  {
+    "id": "ihy",
+    "name": "Ihy",
+    "gender": "god",
+    "title": "God of Music & the Sistrum",
+    "glyph": "🎵",
+    "traits": ["sistrum shaker", "music child", "Hathor's son", "golden youth", "joy incarnate"]
+  },
+  {
+    "id": "aker",
+    "name": "Aker",
+    "gender": "god",
+    "title": "God of the Horizon & Earth",
+    "glyph": "🌅",
+    "traits": ["earth lion", "horizon guardian", "dawn and dusk", "underworld gate", "earth's sentinel"]
+  },
+  {
+    "id": "tutu",
+    "name": "Tutu",
+    "gender": "god",
+    "title": "Master of Demons, Protector",
+    "glyph": "🦁",
+    "traits": ["demon master", "evil repeller", "sphinx protector", "night guardian", "chaos tamer"]
+  },
+  {
+    "id": "shay",
+    "name": "Shay",
+    "gender": "god",
+    "title": "God of Fate & Destiny",
+    "glyph": "🎲",
+    "traits": ["fate dealer", "life length giver", "destiny writer", "birth companion", "end decider"]
+  },
+  {
+    "id": "hu",
+    "name": "Hu",
+    "gender": "god",
+    "title": "God of the First Word",
+    "glyph": "💬",
+    "traits": ["first utterance", "word of power", "creative speech", "divine command", "voice of Ra"]
+  },
+  {
+    "id": "sia",
+    "name": "Sia",
+    "gender": "god",
+    "title": "God of Perception & Insight",
+    "glyph": "👁️",
+    "traits": ["divine insight", "perception's god", "intuitive mind", "wise seeing", "Ra's intelligence"]
+  },
+  {
+    "id": "heka",
+    "name": "Heka",
+    "gender": "god",
+    "title": "God of Magic & Medicine",
+    "glyph": "🔮",
+    "traits": ["magic essence", "spell caster", "medicine man", "force of words", "primal magic"]
+  },
+  {
+    "id": "tatenen",
+    "name": "Tatenen",
+    "gender": "god",
+    "title": "God of the Earth & Subterranean Depths",
+    "glyph": "🏔️",
+    "traits": ["risen land", "subterranean heat", "earth's depth", "vegetation source", "Memphite earth"]
+  },
+  {
+    "id": "aah",
+    "name": "Aah",
+    "gender": "god",
+    "title": "God of the Moon",
+    "glyph": "🌕",
+    "traits": ["silver moon", "lunar wanderer", "month counter", "night illuminator", "crescent bearer"]
+  },
+  {
+    "id": "wepwawet",
+    "name": "Wepwawet",
+    "gender": "god",
+    "title": "Opener of Ways, Wolf God",
+    "glyph": "🐺",
+    "traits": ["path opener", "wolf guide", "war scout", "death's opener", "way finder"]
+  },
+  {
+    "id": "duamutef",
+    "name": "Duamutef",
+    "gender": "god",
+    "title": "Jackal-headed Guardian of the Dead",
+    "glyph": "𓃣",
+    "traits": ["jackal guardian", "stomach protector", "canopic spirit", "dead's sentinel", "loyalty eternal"]
+  },
+  {
+    "id": "qebehsenuef",
+    "name": "Qebehsenuef",
+    "gender": "god",
+    "title": "Falcon-headed Son of Horus",
+    "glyph": "𓅃",
+    "traits": ["falcon guardian", "intestine keeper", "canopic spirit", "refreshing waters", "dead's companion"]
+  },
+  {
+    "id": "imsety",
+    "name": "Imsety",
+    "gender": "god",
+    "title": "Human-headed Guardian of the Dead",
+    "glyph": "𓀀",
+    "traits": ["human guardian", "liver keeper", "canopic spirit", "Isis protégé", "dead's friend"]
+  },
+  {
+    "id": "nefertem",
+    "name": "Nefertem",
+    "gender": "god",
+    "title": "Lord of the Lotus Blossom",
+    "glyph": "🪷",
+    "traits": ["lotus dawn", "perfume divine", "first sunrise", "blue lotus bloom", "beauty's essence"]
+  },
+  {
+    "id": "harsiese",
+    "name": "Harsiese",
+    "gender": "god",
+    "title": "Horus Son of Isis, Rightful Heir",
+    "glyph": "𓅃",
+    "traits": ["rightful heir", "Isis's champion", "avenger's path", "true kingship", "divine son"]
+  },
+  {
+    "id": "nehebkau",
+    "name": "Nehebkau",
+    "gender": "god",
+    "title": "Snake God Who Provides Ka",
+    "glyph": "🐍",
+    "traits": ["ka provider", "snake power", "magic serpent", "spirit nourisher", "binding force"]
+  },
+  {
+    "id": "soped",
+    "name": "Soped",
+    "gender": "god",
+    "title": "God of War & the Eastern Border",
+    "glyph": "⭐",
+    "traits": ["star warrior", "border guard", "eastern defender", "falcon fighter", "sky sentinel"]
+  },
+  {
+    "id": "khenti-amentiu",
+    "name": "Khenti-Amentiu",
+    "gender": "god",
+    "title": "Foremost of the Westerners",
+    "glyph": "🐺",
+    "traits": ["westerner's lord", "ancient jackal", "death's foremost", "Abydos guardian", "original dead"]
+  },
+  {
+    "id": "hapy-son",
+    "name": "Hapy Son of Horus",
+    "gender": "god",
+    "title": "Baboon-headed Guardian of the Dead",
+    "glyph": "🐒",
+    "traits": ["baboon guardian", "lung keeper", "canopic spirit", "wisdom protector", "primate power"]
+  },
+  {
+    "id": "mekhenty-er-irty",
+    "name": "Mekhenty-er-Irty",
+    "gender": "god",
+    "title": "God of the Blind & Sighted",
+    "glyph": "👁️",
+    "traits": ["sight and blindness", "dual perception", "inner vision", "outer sight", "balance of senses"]
+  },
+  {
+    "id": "mahaf",
+    "name": "Mahaf",
+    "gender": "god",
+    "title": "Ferryman of the Dead",
+    "glyph": "⛵",
+    "traits": ["backward looker", "dead's ferryman", "underworld sailor", "river of death", "soul transporter"]
+  },
+  {
+    "id": "nebheru",
+    "name": "Nebheru",
+    "gender": "god",
+    "title": "Lord of the Face, God of Beauty",
+    "glyph": "🌺",
+    "traits": ["beautiful face", "aesthetic divine", "heavenly beauty", "graceful lord", "divine visage"]
+  },
+  {
+    "id": "harendotes",
+    "name": "Harendotes",
+    "gender": "god",
+    "title": "Horus the Avenger",
+    "glyph": "⚔️",
+    "traits": ["avenger's wrath", "Set's defeater", "justice seeker", "protective son", "righteous anger"]
+  },
+  {
+    "id": "hor-hekenu",
+    "name": "Hor-Hekenu",
+    "gender": "god",
+    "title": "Horus of Praises",
+    "glyph": "🌟",
+    "traits": ["praised Horus", "divine acclaim", "heavenly honor", "sky's glory", "celestial praise"]
+  },
+  {
+    "id": "neferhotep",
+    "name": "Neferhotep",
+    "gender": "god",
+    "title": "God of Healing & Restoration",
+    "glyph": "🌿",
+    "traits": ["beautiful healing", "restoration power", "divine remedy", "Abydos healer", "renewal grace"]
+  },
+  {
+    "id": "ptah-sokar",
+    "name": "Ptah-Sokar",
+    "gender": "god",
+    "title": "God of Death, Resurrection & Craft",
+    "glyph": "🔨",
+    "traits": ["death craftsman", "resurrection art", "creative death", "Memphite fusion", "transformative power"]
+  }
+]
